@@ -24,6 +24,14 @@
 
 <div class="sticker">🐱💕</div>
 
+<div class="top-hearts">
+	<span>💖</span>
+	<span>💕</span>
+	<span>💗</span>
+	<span>❤️</span>
+	<span>✨</span>
+</div>
+
 <h1>Hey Sakshi ❤️</h1>
 
 <p>
@@ -31,9 +39,10 @@ I have created something special for you...<br>
 Do you want to see? 🎁
 </p>
 
-<button onclick="showPage('page2')">
-YES 💖
-</button>
+<div class="choice-row">
+	<button class="yes" onclick="showPage('page2')">YES 💖</button>
+	<button class="no" onclick="askWhyNo()">NO 😿</button>
+</div>
 
 </section>
 
@@ -76,6 +85,19 @@ YES 💖
 </div>
 
 </section>
+
+<!-- NO response modal -->
+<div id="noModal" class="modal hidden">
+	<div class="modal-content">
+		<h2>why did you clicked no...</h2>
+		<div class="modal-sticker">
+			<img src="sticker.svg" alt="sticker" />
+		</div>
+		<div class="modal-actions">
+			<button onclick="closeNoModal()">Okay</button>
+		</div>
+	</div>
+</div>
 
 <!-- PAGE 3 -->
 
@@ -136,6 +158,24 @@ Next ❤️
 
 <div class="letter">
 
+<div class="top-hearts">
+<span>💖</span>
+<span>💕</span>
+<span>💘</span>
+<span>💝</span>
+<span>❤️</span>
+<span>✨</span>
+</div>
+
+<div class="side-hearts left">
+<span>💖</span>
+<span>💕</span>
+<span>💞</span>
+<span>💗</span>
+<span>❤️</span>
+<span>✨</span>
+</div>
+
 <h1>💌</h1>
 
 <p id="typewriter"></p>
@@ -146,6 +186,15 @@ Next ❤️
 <span>💘</span>
 <span>💝</span>
 <span>❤️</span>
+<span>✨</span>
+</div>
+
+<div class="side-hearts right">
+<span>💘</span>
+<span>💝</span>
+<span>💗</span>
+<span>💞</span>
+<span>💖</span>
 <span>✨</span>
 </div>
 
@@ -164,6 +213,8 @@ Continue
 <div class="hug">
 🐱🤗🐱
 </div>
+
+<div id="hugEmojis" class="hug-emojis"></div>
 
 <h1>Virtual Hug</h1>
 
@@ -205,9 +256,10 @@ Continue
 You mean a lot to me ❤️
 </p>
 
-<button onclick="showPage('page9')">
-YES ❤️
-</button>
+<div class="choice-row">
+	<button class="yes" onclick="handleWillYou(true)">YES ❤️</button>
+	<button class="no" onclick="handleWillYou(false)">NO 💔</button>
+</div>
 
 </section>
 
@@ -226,7 +278,7 @@ Forever & Always
 </h2>
 
 <p>
-— Shreyas ❤️
+❤️ Shreyas
 </p>
 
 <button onclick="showPage('page10')">
